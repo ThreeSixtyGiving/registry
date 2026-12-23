@@ -80,7 +80,7 @@ pycparser==3.0
     # via cffi
 pyflakes==3.4.0
     # via flake8
-pyjwt[crypto]==2.13.0
+pyjwt[crypto]==2.15.0
     # via simple-salesforce
 pyparsing==2.4.7
     # via python-soql-parser

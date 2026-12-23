@@ -36,7 +36,7 @@ platformdirs==4.11.2
     # via zeep
 pycparser==3.0
     # via cffi
-pyjwt[crypto]==2.13.0
+pyjwt[crypto]==2.15.0
     # via simple-salesforce
 requests==2.34.2
     # via
