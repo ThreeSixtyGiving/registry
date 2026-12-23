@@ -8,11 +8,11 @@ asgiref==3.12.1
     # via django
 attrs==26.1.0
     # via zeep
-black==26.10.1
+black==26.12.0
     # via -r requirements_dev.in
 build==1.5.0
     # via pip-tools
-certifi==2026.10.19
+certifi==2026.11.20
     # via
     #   -r requirements.in
     #   requests
@@ -36,9 +36,9 @@ filelock==4.3.0
     # via
     #   python-discovery
     #   virtualenv
-flake8==7.3.0
+flake8==7.5.0
     # via -r requirements_dev.in
-gunicorn==26.0.0
+gunicorn==27.0.1
     # via -r requirements.in
 identify==2.6.20
     # via pre-commit
@@ -60,25 +60,24 @@ packaging==26.3
     # via
     #   black
     #   build
-    #   gunicorn
     #   virtualenv
     #   wheel
 pathspec==1.1.1
     # via black
-pip-tools==7.6.1
+pip-tools==7.7.0
     # via -r requirements_dev.in
 platformdirs==4.11.2
     # via
     #   black
     #   virtualenv
     #   zeep
-pre-commit==4.6.2
+pre-commit==4.7.0
     # via -r requirements_dev.in
-pycodestyle==2.14.0
+pycodestyle==2.15.0
     # via flake8
 pycparser==3.0
     # via cffi
-pyflakes==3.4.0
+pyflakes==4.1.0
     # via flake8
 pyjwt[crypto]==2.15.0
     # via simple-salesforce
@@ -106,7 +105,7 @@ requests-file==3.0.1
     # via zeep
 requests-toolbelt==1.0.0
     # via zeep
-simple-salesforce==1.12.10
+simple-salesforce==1.12.11
     # via -r requirements.in
 sqlparse==0.6.1
     # via django
