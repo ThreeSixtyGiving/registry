@@ -54,7 +54,7 @@ sqlparse==0.6.0
     # via django
 typing-extensions==4.16.0
     # via simple-salesforce
-urllib3==2.7.0
+urllib3==2.8.0
     # via requests
 zeep==4.3.3
     # via simple-salesforce
