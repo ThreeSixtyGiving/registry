@@ -118,7 +118,7 @@ virtualenv==21.14.2
     # via pre-commit
 wheel==0.48.0
     # via pip-tools
-zeep==4.3.3
+zeep==5.0.0
     # via simple-salesforce
 
 # The following packages are considered to be unsafe in a requirements file:

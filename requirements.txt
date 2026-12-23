@@ -56,5 +56,5 @@ typing-extensions==4.16.0
     # via simple-salesforce
 urllib3==2.8.0
     # via requests
-zeep==4.3.3
+zeep==5.0.0
     # via simple-salesforce
