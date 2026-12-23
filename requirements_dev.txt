@@ -30,7 +30,7 @@ cryptography==50.0.0
     # via pyjwt
 distlib==0.4.3
     # via virtualenv
-django==6.1
+django==6.1.4
     # via -r requirements.in
 filelock==4.0.8
     # via
