@@ -114,7 +114,7 @@ typing-extensions==4.16.0
     # via simple-salesforce
 urllib3==2.8.0
     # via requests
-virtualenv==21.14.2
+virtualenv==21.14.13
     # via pre-commit
 wheel==0.48.0
     # via pip-tools
